@@ -1,0 +1,6 @@
+#!/bin/bash
+export PATH="/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+PROJECT_DIR="/Users/shi/Programming Projects/Trend Prediction"
+PYTHON="$PROJECT_DIR/.venv/bin/python"
+cd "$PROJECT_DIR"
+exec "$PYTHON" -m src.main

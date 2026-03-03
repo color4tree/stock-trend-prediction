@@ -22,8 +22,8 @@ env/
 .DS_Store
 
 # Data & Models (large/generated files)
-src/data/cache/*.parquet
-src/data/models/**/*.joblib
+src/data/cache/
+src/data/models/
 
 # Logs
 *.log
